@@ -407,10 +407,28 @@ def nt_calibration(df: pd.DataFrame) -> dict:
             "need_per_league": MIN_CAL, "need_per_band": MIN_CAL, "all": round(float(d["ratio"].median()), 4) if len(d) else None}
 
 
+LEAGUE_ALIAS = {"LaLiga": "La Liga", "England League 1": "League One", "EFL Championship": "Championship"}
+
+
+def _clean(o):
+    """NaN og uendelig blir null, så fila er gyldig JSON."""
+    if isinstance(o, dict):
+        return {k: _clean(v) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [_clean(v) for v in o]
+    if isinstance(o, (float, np.floating)):
+        return float(o) if np.isfinite(o) else None
+    if isinstance(o, np.integer):
+        return int(o)
+    return o
+
+
 def main(path: str):
     ms = json.loads(Path(path).read_text())
     ms = [m.get("data", m) for m in ms]
     ms = [m for m in ms if m.get("locked_at")]
+    for m in ms:  # samme liga under ett navn (morgenkjøringen har skrevet både «LaLiga» og «La Liga»)
+        m["league"] = LEAGUE_ALIAS.get(m.get("league"), m.get("league"))
     df = outcome_rows(ms)
     n_with = int(df.groupby(["league"]).size().sum() // 3) if not df.empty else 0
     out = {"generated": pd.Timestamp.now(tz="Europe/Oslo").isoformat(timespec="seconds"),
@@ -418,7 +436,7 @@ def main(path: str):
            "race": (rc := race(ms)), "selection": selection(rc), "nt_lag": model_a(df, n_with), "closing_line": model_b(df), "nt_calibration": nt_calibration(df)}
     (ROOT / "out" / "nt_calibration.json").write_text(json.dumps(out["nt_calibration"], ensure_ascii=False, indent=1))
     (ROOT / "out").mkdir(exist_ok=True)
-    (ROOT / "out" / "live_learning.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=float))
+    (ROOT / "out" / "live_learning.json").write_text(json.dumps(_clean(out), ensure_ascii=False, indent=1, default=float))
     print(f"Live-valg: {out['selection']['status']} ({out['selection']['reason']})")
     print(f"{out['n_logged']} kamper logget, {out['n_done']} ferdige. NT-treghet: {out['nt_lag']['status']}, sluttodds: {out['closing_line']['status']}")
 

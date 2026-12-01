@@ -76,3 +76,14 @@ Pinnacle), men som mangler i `predictions.json`, skrives til `data/extra_fixture
 Når 150 kamper er logget, konkurrerer logistisk regresjon, beslutningstre og LightGBM om å spå når NT henger etter
 (klassifisering, AUC) og hvor god NT-prisen blir (regresjon på NT-odds × skarp sannsynlighet − 1, R², kamper holdt samlet i
 kryssvalideringen). Beste modell vises i dashboardet.
+
+## NT-odds (scripts/nt_odds.py)
+
+`python3 scripts/nt_odds.py --hours 40` leser Norsk Tippings offentlige Oddsen-side i headless nettleser og skriver HUB og
+over/under 2,5 for de ni ligaene og europacupene som JSON (`--landslag` tar med landslag). Morgenkjøringen og kjøringene før
+avspark bruker den i stedet for å klikke seg gjennom siden.
+
+## Instruksene til kjøringene
+
+`docs/morgenkjoring.md` og `docs/forkamp.md` er instruksene de planlagte kjøringene følger: oppgavene kloner repoet og leser
+fila. Endringer i dem endrer altså hva kjøringene gjør, og gjøres bare etter avtale med SJ.
