@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-05T07:53:15+01:00",
+ "generated": "2026-12-06T07:56:59+01:00",
  "time_zone": "Europe/Oslo",
  "model_version": "2.1",
  "prob_model": "stack_lr",
  "bet_rule": {
   "model": "mkt_sharp",
   "edge_min": 0.02,
-  "clv": 0.014055359440173382,
-  "n": 650,
-  "roi": -0.010073616490210694,
-  "value": 9.135983636112698
+  "clv": 0.01424787508815379,
+  "n": 651,
+  "roi": -0.011594240735233413,
+  "value": 9.275366682388118
  },
  "staking": "kelly_33",
  "staking_label": "⅓ Kelly",
@@ -35,2346 +35,6 @@
  "note": "p = beste kalibrerte modell. Spill et utfall bare hvis NT-odds >= nt_min_odds. time og kickoff er norsk tid.",
  "fixtures": [
   {
-   "league": "2. Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "13:00",
-   "kickoff": "2026-12-05T13:00:00+01:00",
-   "home": "Kaiserslautern",
-   "away": "Greuther Furth",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.4817,
-     "p_rule": 0.4901,
-     "nt_min_odds": 2.08,
-     "avg_odds": 1.89,
-     "sharp_odds": 1.99
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2638,
-     "p_rule": 0.2566,
-     "nt_min_odds": 3.97,
-     "avg_odds": 3.59,
-     "sharp_odds": 3.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2546,
-     "p_rule": 0.2533,
-     "nt_min_odds": 4.03,
-     "avg_odds": 3.55,
-     "sharp_odds": 3.85
-    }
-   },
-   "over25": {
-    "p_model": 0.5746,
-    "p_market": 0.5612,
-    "avg_over": 1.66,
-    "avg_under": 2.1
-   },
-   "btts": {
-    "p_model": 0.533
-   },
-   "own_model": {
-    "p_h": 0.5319,
-    "p_d": 0.2474,
-    "p_a": 0.2207,
-    "xg_home": 1.7704,
-    "xg_away": 1.0662
-   }
-  },
-  {
-   "league": "2. Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "13:00",
-   "kickoff": "2026-12-05T13:00:00+01:00",
-   "home": "Karlsruhe",
-   "away": "Holstein Kiel",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3474,
-     "p_rule": 0.3511,
-     "nt_min_odds": 2.9,
-     "avg_odds": 2.57,
-     "sharp_odds": 2.8
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2623,
-     "p_rule": 0.2587,
-     "nt_min_odds": 3.94,
-     "avg_odds": 3.53,
-     "sharp_odds": 3.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3903,
-     "p_rule": 0.3901,
-     "nt_min_odds": 2.61,
-     "avg_odds": 2.41,
-     "sharp_odds": 2.52
-    }
-   },
-   "over25": {
-    "p_model": 0.5993,
-    "p_market": 0.5871,
-    "avg_over": 1.58,
-    "avg_under": 2.23
-   },
-   "btts": {
-    "p_model": 0.5711
-   },
-   "own_model": {
-    "p_h": 0.405,
-    "p_d": 0.2621,
-    "p_a": 0.3329,
-    "xg_home": 1.5198,
-    "xg_away": 1.3587
-   }
-  },
-  {
-   "league": "2. Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "13:00",
-   "kickoff": "2026-12-05T13:00:00+01:00",
-   "home": "Nurnberg",
-   "away": "Bochum",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.4393,
-     "p_rule": 0.4572,
-     "nt_min_odds": 2.23,
-     "avg_odds": 2.06,
-     "sharp_odds": 2.16
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2715,
-     "p_rule": 0.2565,
-     "nt_min_odds": 3.98,
-     "avg_odds": 3.51,
-     "sharp_odds": 3.85
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2891,
-     "p_rule": 0.2863,
-     "nt_min_odds": 3.56,
-     "avg_odds": 3.13,
-     "sharp_odds": 3.45
-    }
-   },
-   "over25": {
-    "p_model": 0.5891,
-    "p_market": 0.5714,
-    "avg_over": 1.62,
-    "avg_under": 2.18
-   },
-   "btts": {
-    "p_model": 0.5485
-   },
-   "own_model": {
-    "p_h": 0.4966,
-    "p_d": 0.2529,
-    "p_a": 0.2505,
-    "xg_home": 1.7078,
-    "xg_away": 1.1532
-   }
-  },
-  {
-   "league": "Premier League",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "13:30",
-   "kickoff": "2026-12-05T13:30:00+01:00",
-   "home": "Chelsea",
-   "away": "Liverpool",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.2746,
-     "p_rule": 0.2836,
-     "nt_min_odds": 3.6,
-     "avg_odds": 3.26,
-     "sharp_odds": 3.5
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2415,
-     "p_rule": 0.2482,
-     "nt_min_odds": 4.11,
-     "avg_odds": 3.79,
-     "sharp_odds": 4.0
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.484,
-     "p_rule": 0.4682,
-     "nt_min_odds": 2.18,
-     "avg_odds": 2.03,
-     "sharp_odds": 2.12
-    }
-   },
-   "over25": {
-    "p_model": 0.6484,
-    "p_market": 0.6355,
-    "avg_over": 1.48,
-    "avg_under": 2.56
-   },
-   "btts": {
-    "p_model": 0.6088
-   },
-   "own_model": {
-    "p_h": 0.3502,
-    "p_d": 0.2476,
-    "p_a": 0.4022,
-    "xg_home": 1.5837,
-    "xg_away": 1.7069
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "13:30",
-   "kickoff": "2026-12-05T13:30:00+01:00",
-   "home": "Bolton",
-   "away": "Blackburn",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.4145,
-     "p_rule": 0.4084,
-     "nt_min_odds": 2.5,
-     "avg_odds": 2.31,
-     "sharp_odds": 2.4
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2647,
-     "p_rule": 0.2649,
-     "nt_min_odds": 3.85,
-     "avg_odds": 3.56,
-     "sharp_odds": 3.7
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3209,
-     "p_rule": 0.3267,
-     "nt_min_odds": 3.12,
-     "avg_odds": 2.84,
-     "sharp_odds": 3.0
-    }
-   },
-   "over25": {
-    "p_model": 0.5667,
-    "p_market": 0.5592,
-    "avg_over": 1.67,
-    "avg_under": 2.12
-   },
-   "btts": {
-    "p_model": 0.5723
-   },
-   "own_model": {
-    "p_h": 0.4197,
-    "p_d": 0.2514,
-    "p_a": 0.3289,
-    "xg_home": 1.5529,
-    "xg_away": 1.3493
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "13:30",
-   "kickoff": "2026-12-05T13:30:00+01:00",
-   "home": "Bristol City",
-   "away": "Swansea",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3586,
-     "p_rule": 0.3648,
-     "nt_min_odds": 2.8,
-     "avg_odds": 2.63,
-     "sharp_odds": 2.72
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.274,
-     "p_rule": 0.2756,
-     "nt_min_odds": 3.7,
-     "avg_odds": 3.38,
-     "sharp_odds": 3.6
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3674,
-     "p_rule": 0.3595,
-     "nt_min_odds": 2.84,
-     "avg_odds": 2.56,
-     "sharp_odds": 2.76
-    }
-   },
-   "over25": {
-    "p_model": 0.509,
-    "p_market": 0.5064,
-    "avg_over": 1.86,
-    "avg_under": 1.87
-   },
-   "btts": {
-    "p_model": 0.5299
-   },
-   "own_model": {
-    "p_h": 0.376,
-    "p_d": 0.2746,
-    "p_a": 0.3493,
-    "xg_home": 1.2862,
-    "xg_away": 1.23
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "13:30",
-   "kickoff": "2026-12-05T13:30:00+01:00",
-   "home": "Middlesbrough",
-   "away": "Derby",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.7832,
-     "p_rule": 0.7775,
-     "nt_min_odds": 1.31,
-     "avg_odds": 1.23,
-     "sharp_odds": 1.26
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.14,
-     "p_rule": 0.1441,
-     "nt_min_odds": 7.08,
-     "avg_odds": 6.2,
-     "sharp_odds": 6.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.0768,
-     "p_rule": 0.0784,
-     "nt_min_odds": 13.01,
-     "avg_odds": 10.27,
-     "sharp_odds": 12.5
-    }
-   },
-   "over25": {
-    "p_model": 0.6858,
-    "p_market": 0.6636,
-    "avg_over": 1.42,
-    "avg_under": 2.73
-   },
-   "btts": {
-    "p_model": 0.5271
-   },
-   "own_model": {
-    "p_h": 0.6413,
-    "p_d": 0.2079,
-    "p_a": 0.1508,
-    "xg_home": 2.0448,
-    "xg_away": 0.8817
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "13:30",
-   "kickoff": "2026-12-05T13:30:00+01:00",
-   "home": "Watford",
-   "away": "Millwall",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3155,
-     "p_rule": 0.3148,
-     "nt_min_odds": 3.24,
-     "avg_odds": 2.89,
-     "sharp_odds": 3.15
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2702,
-     "p_rule": 0.2754,
-     "nt_min_odds": 3.7,
-     "avg_odds": 3.43,
-     "sharp_odds": 3.6
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.4143,
-     "p_rule": 0.4098,
-     "nt_min_odds": 2.49,
-     "avg_odds": 2.32,
-     "sharp_odds": 2.42
-    }
-   },
-   "over25": {
-    "p_model": 0.5396,
-    "p_market": 0.5178,
-    "avg_over": 1.79,
-    "avg_under": 1.96
-   },
-   "btts": {
-    "p_model": 0.5138
-   },
-   "own_model": {
-    "p_h": 0.3317,
-    "p_d": 0.2818,
-    "p_a": 0.3865,
-    "xg_home": 1.1442,
-    "xg_away": 1.2574
-   }
-  },
-  {
-   "league": "La Liga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "14:00",
-   "kickoff": "2026-12-05T14:00:00+01:00",
-   "home": "Santander",
-   "away": "La Coruna",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.4133,
-     "p_rule": 0.4086,
-     "nt_min_odds": 2.5,
-     "avg_odds": 2.3,
-     "sharp_odds": 2.44
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2654,
-     "p_rule": 0.2524,
-     "nt_min_odds": 4.04,
-     "avg_odds": 3.71,
-     "sharp_odds": 3.95
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3212,
-     "p_rule": 0.3391,
-     "nt_min_odds": 3.01,
-     "avg_odds": 2.77,
-     "sharp_odds": 2.94
-    }
-   },
-   "over25": {
-    "p_model": 0.6338,
-    "p_market": 0.6355,
-    "avg_over": 1.49,
-    "avg_under": 2.5
-   },
-   "btts": {
-    "p_model": 0.6286
-   },
-   "own_model": {
-    "p_h": 0.4691,
-    "p_d": 0.2211,
-    "p_a": 0.3098,
-    "xg_home": 2.0148,
-    "xg_away": 1.6177
-   }
-  },
-  {
-   "league": "Serie A",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:00",
-   "kickoff": "2026-12-05T15:00:00+01:00",
-   "home": "Monza",
-   "away": "Como",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.122,
-     "p_rule": 0.1184,
-     "nt_min_odds": 8.62,
-     "avg_odds": 7.02,
-     "sharp_odds": 8.4
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1734,
-     "p_rule": 0.1912,
-     "nt_min_odds": 5.33,
-     "avg_odds": 4.92,
-     "sharp_odds": 5.2
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.7046,
-     "p_rule": 0.6904,
-     "nt_min_odds": 1.48,
-     "avg_odds": 1.39,
-     "sharp_odds": 1.44
-    }
-   },
-   "over25": {
-    "p_model": 0.6466,
-    "p_market": 0.6402,
-    "avg_over": 1.49,
-    "avg_under": 2.53
-   },
-   "btts": {
-    "p_model": 0.5448
-   },
-   "own_model": {
-    "p_h": 0.1625,
-    "p_d": 0.1972,
-    "p_a": 0.6404,
-    "xg_home": 0.9684,
-    "xg_away": 2.1281
-   }
-  },
-  {
-   "league": "Serie B",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:00",
-   "kickoff": "2026-12-05T15:00:00+01:00",
-   "home": "Cesena",
-   "away": "Carrarese",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3862,
-     "p_rule": 0.3951,
-     "nt_min_odds": 2.58,
-     "avg_odds": 2.32,
-     "sharp_odds": 2.5
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.3081,
-     "p_rule": 0.3186,
-     "nt_min_odds": 3.2,
-     "avg_odds": 3.05,
-     "sharp_odds": 3.1
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3057,
-     "p_rule": 0.2863,
-     "nt_min_odds": 3.56,
-     "avg_odds": 3.02,
-     "sharp_odds": 3.45
-    }
-   },
-   "over25": {
-    "p_model": 0.4611,
-    "p_market": 0.4523,
-    "avg_over": 2.02,
-    "avg_under": 1.72
-   },
-   "btts": {
-    "p_model": 0.5128
-   },
-   "own_model": {
-    "p_h": 0.4301,
-    "p_d": 0.2963,
-    "p_a": 0.2736,
-    "xg_home": 1.3227,
-    "xg_away": 1.003
-   }
-  },
-  {
-   "league": "Serie B",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:00",
-   "kickoff": "2026-12-05T15:00:00+01:00",
-   "home": "Mantova",
-   "away": "Ascoli",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.4803,
-     "p_rule": 0.4806,
-     "nt_min_odds": 2.12,
-     "avg_odds": 1.96,
-     "sharp_odds": 2.04
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2621,
-     "p_rule": 0.258,
-     "nt_min_odds": 3.95,
-     "avg_odds": 3.56,
-     "sharp_odds": 3.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2577,
-     "p_rule": 0.2614,
-     "nt_min_odds": 3.9,
-     "avg_odds": 3.36,
-     "sharp_odds": 3.75
-    }
-   },
-   "over25": {
-    "p_model": 0.591,
-    "p_market": 0.5658,
-    "avg_over": 1.63,
-    "avg_under": 2.16
-   },
-   "btts": {
-    "p_model": 0.5429
-   },
-   "own_model": {
-    "p_h": 0.4231,
-    "p_d": 0.2733,
-    "p_a": 0.3035,
-    "xg_home": 1.482,
-    "xg_away": 1.2216
-   }
-  },
-  {
-   "league": "Serie B",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:00",
-   "kickoff": "2026-12-05T15:00:00+01:00",
-   "home": "Modena",
-   "away": "Arezzo",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.6919,
-     "p_rule": 0.6847,
-     "nt_min_odds": 1.49,
-     "avg_odds": 1.38,
-     "sharp_odds": 1.43
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2016,
-     "p_rule": 0.204,
-     "nt_min_odds": 5.0,
-     "avg_odds": 4.46,
-     "sharp_odds": 4.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1065,
-     "p_rule": 0.1113,
-     "nt_min_odds": 9.17,
-     "avg_odds": 7.05,
-     "sharp_odds": 8.8
-    }
-   },
-   "over25": {
-    "p_model": 0.5598,
-    "p_market": 0.5482,
-    "avg_over": 1.69,
-    "avg_under": 2.05
-   },
-   "btts": {
-    "p_model": 0.4736
-   },
-   "own_model": {
-    "p_h": 0.668,
-    "p_d": 0.2198,
-    "p_a": 0.1122,
-    "xg_home": 1.9317,
-    "xg_away": 0.6632
-   }
-  },
-  {
-   "league": "Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:30",
-   "kickoff": "2026-12-05T15:30:00+01:00",
-   "home": "Augsburg",
-   "away": "FC Koln",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.4625,
-     "p_rule": 0.4734,
-     "nt_min_odds": 2.15,
-     "avg_odds": 2.0,
-     "sharp_odds": 2.1
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.248,
-     "p_rule": 0.2425,
-     "nt_min_odds": 4.21,
-     "avg_odds": 3.9,
-     "sharp_odds": 4.1
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2895,
-     "p_rule": 0.2841,
-     "nt_min_odds": 3.59,
-     "avg_odds": 3.21,
-     "sharp_odds": 3.5
-    }
-   },
-   "over25": {
-    "p_model": 0.6818,
-    "p_market": 0.6711,
-    "avg_over": 1.42,
-    "avg_under": 2.74
-   },
-   "btts": {
-    "p_model": 0.5858
-   },
-   "own_model": {
-    "p_h": 0.4997,
-    "p_d": 0.2357,
-    "p_a": 0.2646,
-    "xg_home": 1.8958,
-    "xg_away": 1.3365
-   }
-  },
-  {
-   "league": "Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:30",
-   "kickoff": "2026-12-05T15:30:00+01:00",
-   "home": "Freiburg",
-   "away": "Hoffenheim",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.5147,
-     "p_rule": 0.5233,
-     "nt_min_odds": 1.95,
-     "avg_odds": 1.82,
-     "sharp_odds": 1.89
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2452,
-     "p_rule": 0.2412,
-     "nt_min_odds": 4.23,
-     "avg_odds": 3.93,
-     "sharp_odds": 4.1
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2401,
-     "p_rule": 0.2355,
-     "nt_min_odds": 4.33,
-     "avg_odds": 3.78,
-     "sharp_odds": 4.2
-    }
-   },
-   "over25": {
-    "p_model": 0.6368,
-    "p_market": 0.6353,
-    "avg_over": 1.5,
-    "avg_under": 2.51
-   },
-   "btts": {
-    "p_model": 0.5903
-   },
-   "own_model": {
-    "p_h": 0.5195,
-    "p_d": 0.2348,
-    "p_a": 0.2457,
-    "xg_home": 1.9119,
-    "xg_away": 1.2632
-   }
-  },
-  {
-   "league": "Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:30",
-   "kickoff": "2026-12-05T15:30:00+01:00",
-   "home": "Leverkusen",
-   "away": "M'gladbach",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.7516,
-     "p_rule": 0.7462,
-     "nt_min_odds": 1.37,
-     "avg_odds": 1.29,
-     "sharp_odds": 1.33
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1476,
-     "p_rule": 0.1504,
-     "nt_min_odds": 6.78,
-     "avg_odds": 6.13,
-     "sharp_odds": 6.6
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1008,
-     "p_rule": 0.1034,
-     "nt_min_odds": 9.87,
-     "avg_odds": 7.95,
-     "sharp_odds": 9.6
-    }
-   },
-   "over25": {
-    "p_model": 0.751,
-    "p_market": 0.7407,
-    "avg_over": 1.29,
-    "avg_under": 3.45
-   },
-   "btts": {
-    "p_model": 0.5804
-   },
-   "own_model": {
-    "p_h": 0.7119,
-    "p_d": 0.1632,
-    "p_a": 0.1249,
-    "xg_home": 2.7408,
-    "xg_away": 1.1112
-   }
-  },
-  {
-   "league": "Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:30",
-   "kickoff": "2026-12-05T15:30:00+01:00",
-   "home": "RB Leipzig",
-   "away": "Mainz",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.633,
-     "p_rule": 0.634,
-     "nt_min_odds": 1.61,
-     "avg_odds": 1.51,
-     "sharp_odds": 1.57
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1982,
-     "p_rule": 0.1914,
-     "nt_min_odds": 5.33,
-     "avg_odds": 4.77,
-     "sharp_odds": 5.2
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1687,
-     "p_rule": 0.1746,
-     "nt_min_odds": 5.84,
-     "avg_odds": 5.08,
-     "sharp_odds": 5.7
-    }
-   },
-   "over25": {
-    "p_model": 0.7432,
-    "p_market": 0.7393,
-    "avg_over": 1.3,
-    "avg_under": 3.37
-   },
-   "btts": {
-    "p_model": 0.6001
-   },
-   "own_model": {
-    "p_h": 0.6487,
-    "p_d": 0.1848,
-    "p_a": 0.1665,
-    "xg_home": 2.5343,
-    "xg_away": 1.248
-   }
-  },
-  {
-   "league": "Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "15:30",
-   "kickoff": "2026-12-05T15:30:00+01:00",
-   "home": "Union Berlin",
-   "away": "Hamburg",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3872,
-     "p_rule": 0.383,
-     "nt_min_odds": 2.66,
-     "avg_odds": 2.42,
-     "sharp_odds": 2.6
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2822,
-     "p_rule": 0.2805,
-     "nt_min_odds": 3.64,
-     "avg_odds": 3.37,
-     "sharp_odds": 3.55
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3307,
-     "p_rule": 0.3364,
-     "nt_min_odds": 3.03,
-     "avg_odds": 2.79,
-     "sharp_odds": 2.96
-    }
-   },
-   "over25": {
-    "p_model": 0.5347,
-    "p_market": 0.5202,
-    "avg_over": 1.79,
-    "avg_under": 1.96
-   },
-   "btts": {
-    "p_model": 0.5349
-   },
-   "own_model": {
-    "p_h": 0.4165,
-    "p_d": 0.2759,
-    "p_a": 0.3076,
-    "xg_home": 1.4222,
-    "xg_away": 1.1888
-   }
-  },
-  {
-   "league": "Premier League",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Aston Villa",
-   "away": "Crystal Palace",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.5629,
-     "p_rule": 0.5742,
-     "nt_min_odds": 1.78,
-     "avg_odds": 1.67,
-     "sharp_odds": 1.73
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2386,
-     "p_rule": 0.231,
-     "nt_min_odds": 4.42,
-     "avg_odds": 4.09,
-     "sharp_odds": 4.3
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1985,
-     "p_rule": 0.1948,
-     "nt_min_odds": 5.24,
-     "avg_odds": 4.58,
-     "sharp_odds": 5.1
-    }
-   },
-   "over25": {
-    "p_model": 0.6149,
-    "p_market": 0.611,
-    "avg_over": 1.55,
-    "avg_under": 2.36
-   },
-   "btts": {
-    "p_model": 0.5709
-   },
-   "own_model": {
-    "p_h": 0.5625,
-    "p_d": 0.232,
-    "p_a": 0.2056,
-    "xg_home": 1.999,
-    "xg_away": 1.147
-   }
-  },
-  {
-   "league": "Premier League",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Bournemouth",
-   "away": "Hull",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.7147,
-     "p_rule": 0.6957,
-     "nt_min_odds": 1.47,
-     "avg_odds": 1.38,
-     "sharp_odds": 1.43
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1805,
-     "p_rule": 0.1913,
-     "nt_min_odds": 5.33,
-     "avg_odds": 4.92,
-     "sharp_odds": 5.2
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1048,
-     "p_rule": 0.113,
-     "nt_min_odds": 9.02,
-     "avg_odds": 7.28,
-     "sharp_odds": 8.8
-    }
-   },
-   "over25": {
-    "p_model": 0.6137,
-    "p_market": 0.5784,
-    "avg_over": 1.59,
-    "avg_under": 2.25
-   },
-   "btts": {
-    "p_model": 0.5256
-   },
-   "own_model": {
-    "p_h": 0.4969,
-    "p_d": 0.2707,
-    "p_a": 0.2324,
-    "xg_home": 1.5968,
-    "xg_away": 1.0226
-   }
-  },
-  {
-   "league": "Premier League",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Leeds",
-   "away": "Ipswich",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.6759,
-     "p_rule": 0.666,
-     "nt_min_odds": 1.53,
-     "avg_odds": 1.44,
-     "sharp_odds": 1.49
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2009,
-     "p_rule": 0.2067,
-     "nt_min_odds": 4.93,
-     "avg_odds": 4.62,
-     "sharp_odds": 4.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1232,
-     "p_rule": 0.1272,
-     "nt_min_odds": 8.02,
-     "avg_odds": 6.57,
-     "sharp_odds": 7.8
-    }
-   },
-   "over25": {
-    "p_model": 0.5666,
-    "p_market": 0.5672,
-    "avg_over": 1.67,
-    "avg_under": 2.12
-   },
-   "btts": {
-    "p_model": 0.5372
-   },
-   "own_model": {
-    "p_h": 0.6134,
-    "p_d": 0.2256,
-    "p_a": 0.161,
-    "xg_home": 2.0177,
-    "xg_away": 0.9477
-   }
-  },
-  {
-   "league": "Premier League",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Man United",
-   "away": "Coventry",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.6465,
-     "p_rule": 0.6187,
-     "nt_min_odds": 1.65,
-     "avg_odds": 1.52,
-     "sharp_odds": 1.6
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2075,
-     "p_rule": 0.2106,
-     "nt_min_odds": 4.84,
-     "avg_odds": 4.53,
-     "sharp_odds": 4.7
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.146,
-     "p_rule": 0.1707,
-     "nt_min_odds": 5.98,
-     "avg_odds": 5.48,
-     "sharp_odds": 5.8
-    }
-   },
-   "over25": {
-    "p_model": 0.6584,
-    "p_market": 0.6499,
-    "avg_over": 1.45,
-    "avg_under": 2.63
-   },
-   "btts": {
-    "p_model": 0.5999
-   },
-   "own_model": {
-    "p_h": 0.5566,
-    "p_d": 0.2235,
-    "p_a": 0.22,
-    "xg_home": 2.1163,
-    "xg_away": 1.2861
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Cardiff",
-   "away": "Lincoln",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.5591,
-     "p_rule": 0.5471,
-     "nt_min_odds": 1.86,
-     "avg_odds": 1.72,
-     "sharp_odds": 1.8
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2301,
-     "p_rule": 0.2238,
-     "nt_min_odds": 4.56,
-     "avg_odds": 4.16,
-     "sharp_odds": 4.4
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2108,
-     "p_rule": 0.229,
-     "nt_min_odds": 4.45,
-     "avg_odds": 4.07,
-     "sharp_odds": 4.3
-    }
-   },
-   "over25": {
-    "p_model": 0.6586,
-    "p_market": 0.6333,
-    "avg_over": 1.47,
-    "avg_under": 2.57
-   },
-   "btts": {
-    "p_model": 0.5626
-   },
-   "own_model": {
-    "p_h": 0.5698,
-    "p_d": 0.2196,
-    "p_a": 0.2106,
-    "xg_home": 1.9939,
-    "xg_away": 1.1379
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Charlton",
-   "away": "Birmingham",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.2297,
-     "p_rule": 0.2416,
-     "nt_min_odds": 4.22,
-     "avg_odds": 3.87,
-     "sharp_odds": 4.1
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2577,
-     "p_rule": 0.2607,
-     "nt_min_odds": 3.91,
-     "avg_odds": 3.52,
-     "sharp_odds": 3.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.5126,
-     "p_rule": 0.4977,
-     "nt_min_odds": 2.05,
-     "avg_odds": 1.9,
-     "sharp_odds": 1.99
-    }
-   },
-   "over25": {
-    "p_model": 0.504,
-    "p_market": 0.4949,
-    "avg_over": 1.9,
-    "avg_under": 1.84
-   },
-   "btts": {
-    "p_model": 0.5061
-   },
-   "own_model": {
-    "p_h": 0.2796,
-    "p_d": 0.2798,
-    "p_a": 0.4406,
-    "xg_home": 1.018,
-    "xg_away": 1.3495
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Norwich",
-   "away": "Wrexham",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.5478,
-     "p_rule": 0.5356,
-     "nt_min_odds": 1.9,
-     "avg_odds": 1.76,
-     "sharp_odds": 1.83
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2506,
-     "p_rule": 0.2513,
-     "nt_min_odds": 4.06,
-     "avg_odds": 3.75,
-     "sharp_odds": 3.9
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2016,
-     "p_rule": 0.2131,
-     "nt_min_odds": 4.79,
-     "avg_odds": 4.26,
-     "sharp_odds": 4.6
-    }
-   },
-   "over25": {
-    "p_model": 0.5279,
-    "p_market": 0.5266,
-    "avg_over": 1.76,
-    "avg_under": 1.98
-   },
-   "btts": {
-    "p_model": 0.5659
-   },
-   "own_model": {
-    "p_h": 0.5093,
-    "p_d": 0.2423,
-    "p_a": 0.2484,
-    "xg_home": 1.7309,
-    "xg_away": 1.141
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Portsmouth",
-   "away": "West Brom",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.2851,
-     "p_rule": 0.2886,
-     "nt_min_odds": 3.53,
-     "avg_odds": 3.13,
-     "sharp_odds": 3.4
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2822,
-     "p_rule": 0.2886,
-     "nt_min_odds": 3.53,
-     "avg_odds": 3.26,
-     "sharp_odds": 3.4
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.4327,
-     "p_rule": 0.4229,
-     "nt_min_odds": 2.41,
-     "avg_odds": 2.26,
-     "sharp_odds": 2.32
-    }
-   },
-   "over25": {
-    "p_model": 0.4523,
-    "p_market": 0.4532,
-    "avg_over": 2.08,
-    "avg_under": 1.7
-   },
-   "btts": {
-    "p_model": 0.5015
-   },
-   "own_model": {
-    "p_h": 0.342,
-    "p_d": 0.2975,
-    "p_a": 0.3606,
-    "xg_home": 1.0802,
-    "xg_away": 1.1172
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Stoke",
-   "away": "QPR",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3603,
-     "p_rule": 0.3702,
-     "nt_min_odds": 2.76,
-     "avg_odds": 2.5,
-     "sharp_odds": 2.68
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.3161,
-     "p_rule": 0.3149,
-     "nt_min_odds": 3.24,
-     "avg_odds": 3.04,
-     "sharp_odds": 3.15
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3235,
-     "p_rule": 0.3149,
-     "nt_min_odds": 3.24,
-     "avg_odds": 2.93,
-     "sharp_odds": 3.15
-    }
-   },
-   "over25": {
-    "p_model": 0.4391,
-    "p_market": 0.44,
-    "avg_over": 2.1,
-    "avg_under": 1.68
-   },
-   "btts": {
-    "p_model": 0.526
-   },
-   "own_model": {
-    "p_h": 0.4131,
-    "p_d": 0.276,
-    "p_a": 0.3109,
-    "xg_home": 1.3404,
-    "xg_away": 1.1269
-   }
-  },
-  {
-   "league": "Championship",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Wolves",
-   "away": "Southampton",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.5553,
-     "p_rule": 0.5284,
-     "nt_min_odds": 1.93,
-     "avg_odds": 1.81,
-     "sharp_odds": 1.87
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2427,
-     "p_rule": 0.247,
-     "nt_min_odds": 4.13,
-     "avg_odds": 3.78,
-     "sharp_odds": 4.0
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.202,
-     "p_rule": 0.2246,
-     "nt_min_odds": 4.54,
-     "avg_odds": 3.97,
-     "sharp_odds": 4.4
-    }
-   },
-   "over25": {
-    "p_model": 0.5557,
-    "p_market": 0.5468,
-    "avg_over": 1.71,
-    "avg_under": 2.05
-   },
-   "btts": {
-    "p_model": 0.5532
-   },
-   "own_model": {
-    "p_h": 0.3961,
-    "p_d": 0.2612,
-    "p_a": 0.3428,
-    "xg_home": 1.426,
-    "xg_away": 1.3095
-   }
-  },
-  {
-   "league": "League One",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:00",
-   "kickoff": "2026-12-05T16:00:00+01:00",
-   "home": "Peterboro",
-   "away": "Oxford",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3671,
-     "p_rule": 0.3419,
-     "nt_min_odds": 2.98,
-     "avg_odds": 2.75,
-     "sharp_odds": 2.86
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2667,
-     "p_rule": 0.2507,
-     "nt_min_odds": 4.07,
-     "avg_odds": 3.61,
-     "sharp_odds": 3.9
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3662,
-     "p_rule": 0.4074,
-     "nt_min_odds": 2.5,
-     "avg_odds": 2.3,
-     "sharp_odds": 2.4
-    }
-   },
-   "over25": {
-    "p_model": 0.6194,
-    "p_market": 0.6083,
-    "avg_over": 1.54,
-    "avg_under": 2.36
-   },
-   "btts": {
-    "p_model": 0.5763
-   },
-   "own_model": {
-    "p_h": 0.2363,
-    "p_d": 0.2304,
-    "p_a": 0.5334,
-    "xg_home": 1.2314,
-    "xg_away": 1.9365
-   }
-  },
-  {
-   "league": "La Liga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "16:15",
-   "kickoff": "2026-12-05T16:15:00+01:00",
-   "home": "Vallecano",
-   "away": "Levante",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.5422,
-     "p_rule": 0.5363,
-     "nt_min_odds": 1.9,
-     "avg_odds": 1.77,
-     "sharp_odds": 1.85
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2521,
-     "p_rule": 0.248,
-     "nt_min_odds": 4.11,
-     "avg_odds": 3.77,
-     "sharp_odds": 4.0
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2057,
-     "p_rule": 0.2157,
-     "nt_min_odds": 4.73,
-     "avg_odds": 4.26,
-     "sharp_odds": 4.6
-    }
-   },
-   "over25": {
-    "p_model": 0.5668,
-    "p_market": 0.5441,
-    "avg_over": 1.7,
-    "avg_under": 2.07
-   },
-   "btts": {
-    "p_model": 0.5289
-   },
-   "own_model": {
-    "p_h": 0.5045,
-    "p_d": 0.2566,
-    "p_a": 0.2389,
-    "xg_home": 1.6245,
-    "xg_away": 1.0431
-   }
-  },
-  {
-   "league": "Ligue 1",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "17:15",
-   "kickoff": "2026-12-05T17:15:00+01:00",
-   "home": "Lille",
-   "away": "Auxerre",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.6642,
-     "p_rule": 0.6736,
-     "nt_min_odds": 1.51,
-     "avg_odds": 1.45,
-     "sharp_odds": 1.48
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2121,
-     "p_rule": 0.2077,
-     "nt_min_odds": 4.91,
-     "avg_odds": 4.33,
-     "sharp_odds": 4.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1236,
-     "p_rule": 0.1187,
-     "nt_min_odds": 8.59,
-     "avg_odds": 6.65,
-     "sharp_odds": 8.4
-    }
-   },
-   "over25": {
-    "p_model": 0.5371,
-    "p_market": 0.5178,
-    "avg_over": 1.79,
-    "avg_under": 1.95
-   },
-   "btts": {
-    "p_model": 0.485
-   },
-   "own_model": {
-    "p_h": 0.5761,
-    "p_d": 0.2506,
-    "p_a": 0.1733,
-    "xg_home": 1.6487,
-    "xg_away": 0.7855
-   }
-  },
-  {
-   "league": "Serie B",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "17:15",
-   "kickoff": "2026-12-05T17:15:00+01:00",
-   "home": "Padova",
-   "away": "Vicenza",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3941,
-     "p_rule": 0.396,
-     "nt_min_odds": 2.58,
-     "avg_odds": 2.3,
-     "sharp_odds": 2.42
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.3021,
-     "p_rule": 0.2949,
-     "nt_min_odds": 3.46,
-     "avg_odds": 3.18,
-     "sharp_odds": 3.25
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3038,
-     "p_rule": 0.3091,
-     "nt_min_odds": 3.3,
-     "avg_odds": 2.93,
-     "sharp_odds": 3.1
-    }
-   },
-   "over25": {
-    "p_model": 0.4674,
-    "p_market": 0.4704,
-    "avg_over": 1.96,
-    "avg_under": 1.76
-   },
-   "btts": {
-    "p_model": 0.5489
-   },
-   "own_model": {
-    "p_h": 0.4858,
-    "p_d": 0.2614,
-    "p_a": 0.2527,
-    "xg_home": 1.6482,
-    "xg_away": 1.1304
-   }
-  },
-  {
-   "league": "Serie A",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "18:00",
-   "kickoff": "2026-12-05T18:00:00+01:00",
-   "home": "Frosinone",
-   "away": "Inter",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.1639,
-     "p_rule": 0.1714,
-     "nt_min_odds": 5.95,
-     "avg_odds": 5.16,
-     "sharp_odds": 5.8
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1716,
-     "p_rule": 0.1744,
-     "nt_min_odds": 5.85,
-     "avg_odds": 5.04,
-     "sharp_odds": 5.7
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.6644,
-     "p_rule": 0.6541,
-     "nt_min_odds": 1.56,
-     "avg_odds": 1.49,
-     "sharp_odds": 1.52
-    }
-   },
-   "over25": {
-    "p_model": 0.7737,
-    "p_market": 0.7706,
-    "avg_over": 1.24,
-    "avg_under": 3.86
-   },
-   "btts": {
-    "p_model": 0.6648
-   },
-   "own_model": {
-    "p_h": 0.2489,
-    "p_d": 0.1843,
-    "p_a": 0.5668,
-    "xg_home": 1.6875,
-    "xg_away": 2.554
-   }
-  },
-  {
-   "league": "Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "18:30",
-   "kickoff": "2026-12-05T18:30:00+01:00",
-   "home": "Ein Frankfurt",
-   "away": "Werder Bremen",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.4602,
-     "p_rule": 0.4672,
-     "nt_min_odds": 2.18,
-     "avg_odds": 2.04,
-     "sharp_odds": 2.12
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2455,
-     "p_rule": 0.2416,
-     "nt_min_odds": 4.22,
-     "avg_odds": 3.87,
-     "sharp_odds": 4.1
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2943,
-     "p_rule": 0.2913,
-     "nt_min_odds": 3.5,
-     "avg_odds": 3.12,
-     "sharp_odds": 3.4
-    }
-   },
-   "over25": {
-    "p_model": 0.6841,
-    "p_market": 0.6763,
-    "avg_over": 1.41,
-    "avg_under": 2.8
-   },
-   "btts": {
-    "p_model": 0.6086
-   },
-   "own_model": {
-    "p_h": 0.491,
-    "p_d": 0.2289,
-    "p_a": 0.2801,
-    "xg_home": 1.9769,
-    "xg_away": 1.4622
-   }
-  },
-  {
-   "league": "Premier League",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "18:30",
-   "kickoff": "2026-12-05T18:30:00+01:00",
-   "home": "Nott'm Forest",
-   "away": "Brighton",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3256,
-     "p_rule": 0.3199,
-     "nt_min_odds": 3.19,
-     "avg_odds": 2.86,
-     "sharp_odds": 3.1
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2785,
-     "p_rule": 0.2834,
-     "nt_min_odds": 3.6,
-     "avg_odds": 3.38,
-     "sharp_odds": 3.5
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.3959,
-     "p_rule": 0.3967,
-     "nt_min_odds": 2.57,
-     "avg_odds": 2.39,
-     "sharp_odds": 2.5
-    }
-   },
-   "over25": {
-    "p_model": 0.5239,
-    "p_market": 0.5101,
-    "avg_over": 1.82,
-    "avg_under": 1.92
-   },
-   "btts": {
-    "p_model": 0.5337
-   },
-   "own_model": {
-    "p_h": 0.3117,
-    "p_d": 0.2888,
-    "p_a": 0.3995,
-    "xg_home": 1.1714,
-    "xg_away": 1.357
-   }
-  },
-  {
-   "league": "La Liga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "18:30",
-   "kickoff": "2026-12-05T18:30:00+01:00",
-   "home": "Villarreal",
-   "away": "Sociedad",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.5379,
-     "p_rule": 0.5316,
-     "nt_min_odds": 1.92,
-     "avg_odds": 1.77,
-     "sharp_odds": 1.87
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2274,
-     "p_rule": 0.2259,
-     "nt_min_odds": 4.51,
-     "avg_odds": 4.18,
-     "sharp_odds": 4.4
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.2347,
-     "p_rule": 0.2425,
-     "nt_min_odds": 4.21,
-     "avg_odds": 3.83,
-     "sharp_odds": 4.1
-    }
-   },
-   "over25": {
-    "p_model": 0.6925,
-    "p_market": 0.6911,
-    "avg_over": 1.38,
-    "avg_under": 2.91
-   },
-   "btts": {
-    "p_model": 0.5988
-   },
-   "own_model": {
-    "p_h": 0.6054,
-    "p_d": 0.2025,
-    "p_a": 0.1921,
-    "xg_home": 2.2574,
-    "xg_away": 1.2144
-   }
-  },
-  {
-   "league": "Serie B",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "19:30",
-   "kickoff": "2026-12-05T19:30:00+01:00",
-   "home": "Juve Stabia",
-   "away": "Benevento",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.2719,
-     "p_rule": 0.2822,
-     "nt_min_odds": 3.61,
-     "avg_odds": 3.17,
-     "sharp_odds": 3.45
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2872,
-     "p_rule": 0.2907,
-     "nt_min_odds": 3.51,
-     "avg_odds": 3.24,
-     "sharp_odds": 3.35
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.441,
-     "p_rule": 0.4271,
-     "nt_min_odds": 2.39,
-     "avg_odds": 2.15,
-     "sharp_odds": 2.28
-    }
-   },
-   "over25": {
-    "p_model": 0.4993,
-    "p_market": 0.4885,
-    "avg_over": 1.88,
-    "avg_under": 1.82
-   },
-   "btts": {
-    "p_model": 0.5232
-   },
-   "own_model": {
-    "p_h": 0.361,
-    "p_d": 0.297,
-    "p_a": 0.342,
-    "xg_home": 1.2112,
-    "xg_away": 1.1722
-   }
-  },
-  {
-   "league": "2. Bundesliga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "20:30",
-   "kickoff": "2026-12-05T20:30:00+01:00",
-   "home": "Hannover",
-   "away": "Hertha",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.3211,
-     "p_rule": 0.3195,
-     "nt_min_odds": 3.19,
-     "avg_odds": 2.83,
-     "sharp_odds": 3.1
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2586,
-     "p_rule": 0.2573,
-     "nt_min_odds": 3.96,
-     "avg_odds": 3.5,
-     "sharp_odds": 3.85
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.4203,
-     "p_rule": 0.4233,
-     "nt_min_odds": 2.41,
-     "avg_odds": 2.22,
-     "sharp_odds": 2.34
-    }
-   },
-   "over25": {
-    "p_model": 0.6124,
-    "p_market": 0.5856,
-    "avg_over": 1.57,
-    "avg_under": 2.27
-   },
-   "btts": {
-    "p_model": 0.5557
-   },
-   "own_model": {
-    "p_h": 0.3578,
-    "p_d": 0.268,
-    "p_a": 0.3743,
-    "xg_home": 1.3764,
-    "xg_away": 1.4127
-   }
-  },
-  {
-   "league": "Ligue 1",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "20:45",
-   "kickoff": "2026-12-05T20:45:00+01:00",
-   "home": "Lens",
-   "away": "Le Havre",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.734,
-     "p_rule": 0.7323,
-     "nt_min_odds": 1.39,
-     "avg_odds": 1.31,
-     "sharp_odds": 1.35
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1681,
-     "p_rule": 0.1648,
-     "nt_min_odds": 6.19,
-     "avg_odds": 5.43,
-     "sharp_odds": 6.0
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.0979,
-     "p_rule": 0.103,
-     "nt_min_odds": 9.91,
-     "avg_odds": 8.13,
-     "sharp_odds": 9.6
-    }
-   },
-   "over25": {
-    "p_model": 0.6683,
-    "p_market": 0.656,
-    "avg_over": 1.44,
-    "avg_under": 2.67
-   },
-   "btts": {
-    "p_model": 0.5342
-   },
-   "own_model": {
-    "p_h": 0.6904,
-    "p_d": 0.1822,
-    "p_a": 0.1274,
-    "xg_home": 2.3409,
-    "xg_away": 0.9105
-   }
-  },
-  {
-   "league": "Ligue 1",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "20:45",
-   "kickoff": "2026-12-05T20:45:00+01:00",
-   "home": "Monaco",
-   "away": "Angers",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.7756,
-     "p_rule": 0.7639,
-     "nt_min_odds": 1.34,
-     "avg_odds": 1.25,
-     "sharp_odds": 1.29
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1477,
-     "p_rule": 0.154,
-     "nt_min_odds": 6.62,
-     "avg_odds": 5.95,
-     "sharp_odds": 6.4
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.0767,
-     "p_rule": 0.0821,
-     "nt_min_odds": 12.42,
-     "avg_odds": 9.97,
-     "sharp_odds": 12.0
-    }
-   },
-   "over25": {
-    "p_model": 0.6534,
-    "p_market": 0.6417,
-    "avg_over": 1.48,
-    "avg_under": 2.56
-   },
-   "btts": {
-    "p_model": 0.5152
-   },
-   "own_model": {
-    "p_h": 0.6975,
-    "p_d": 0.1855,
-    "p_a": 0.117,
-    "xg_home": 2.2472,
-    "xg_away": 0.8077
-   }
-  },
-  {
-   "league": "Ligue 1",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "20:45",
-   "kickoff": "2026-12-05T20:45:00+01:00",
-   "home": "Paris FC",
-   "away": "Le Mans",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.6734,
-     "p_rule": 0.6606,
-     "nt_min_odds": 1.54,
-     "avg_odds": 1.44,
-     "sharp_odds": 1.48
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.2029,
-     "p_rule": 0.2037,
-     "nt_min_odds": 5.01,
-     "avg_odds": 4.61,
-     "sharp_odds": 4.8
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1237,
-     "p_rule": 0.1358,
-     "nt_min_odds": 7.51,
-     "avg_odds": 6.31,
-     "sharp_odds": 7.2
-    }
-   },
-   "over25": {
-    "p_model": 0.6022,
-    "p_market": 0.5946,
-    "avg_over": 1.58,
-    "avg_under": 2.28
-   },
-   "btts": {
-    "p_model": 0.5588
-   },
-   "own_model": {
-    "p_h": 0.5564,
-    "p_d": 0.2312,
-    "p_a": 0.2124,
-    "xg_home": 1.8727,
-    "xg_away": 1.0768
-   }
-  },
-  {
-   "league": "Ligue 1",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "20:45",
-   "kickoff": "2026-12-05T20:45:00+01:00",
-   "home": "Strasbourg",
-   "away": "Lorient",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.467,
-     "p_rule": 0.4676,
-     "nt_min_odds": 2.18,
-     "avg_odds": 2.03,
-     "sharp_odds": 2.1
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.284,
-     "p_rule": 0.2806,
-     "nt_min_odds": 3.64,
-     "avg_odds": 3.36,
-     "sharp_odds": 3.5
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.249,
-     "p_rule": 0.2518,
-     "nt_min_odds": 4.05,
-     "avg_odds": 3.58,
-     "sharp_odds": 3.9
-    }
-   },
-   "over25": {
-    "p_model": 0.4676,
-    "p_market": 0.4731,
-    "avg_over": 1.97,
-    "avg_under": 1.77
-   },
-   "btts": {
-    "p_model": 0.5484
-   },
-   "own_model": {
-    "p_h": 0.4829,
-    "p_d": 0.2546,
-    "p_a": 0.2625,
-    "xg_home": 1.6122,
-    "xg_away": 1.1264
-   }
-  },
-  {
-   "league": "Serie A",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "20:45",
-   "kickoff": "2026-12-05T20:45:00+01:00",
-   "home": "Napoli",
-   "away": "Lecce",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.7305,
-     "p_rule": 0.7163,
-     "nt_min_odds": 1.42,
-     "avg_odds": 1.33,
-     "sharp_odds": 1.39
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1693,
-     "p_rule": 0.1778,
-     "nt_min_odds": 5.74,
-     "avg_odds": 5.28,
-     "sharp_odds": 5.6
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.1002,
-     "p_rule": 0.1059,
-     "nt_min_odds": 9.63,
-     "avg_odds": 8.08,
-     "sharp_odds": 9.4
-    }
-   },
-   "over25": {
-    "p_model": 0.6336,
-    "p_market": 0.6087,
-    "avg_over": 1.55,
-    "avg_under": 2.36
-   },
-   "btts": {
-    "p_model": 0.4624
-   },
-   "own_model": {
-    "p_h": 0.6519,
-    "p_d": 0.2175,
-    "p_a": 0.1305,
-    "xg_home": 1.8165,
-    "xg_away": 0.6617
-   }
-  },
-  {
-   "league": "Premier League",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "21:00",
-   "kickoff": "2026-12-05T21:00:00+01:00",
-   "home": "Brentford",
-   "away": "Man City",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.2647,
-     "p_rule": 0.2812,
-     "nt_min_odds": 3.63,
-     "avg_odds": 3.28,
-     "sharp_odds": 3.55
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.238,
-     "p_rule": 0.2435,
-     "nt_min_odds": 4.19,
-     "avg_odds": 3.87,
-     "sharp_odds": 4.1
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.4973,
-     "p_rule": 0.4753,
-     "nt_min_odds": 2.15,
-     "avg_odds": 2.0,
-     "sharp_odds": 2.1
-    }
-   },
-   "over25": {
-    "p_model": 0.6423,
-    "p_market": 0.6288,
-    "avg_over": 1.5,
-    "avg_under": 2.48
-   },
-   "btts": {
-    "p_model": 0.5821
-   },
-   "own_model": {
-    "p_h": 0.3251,
-    "p_d": 0.263,
-    "p_a": 0.4119,
-    "xg_home": 1.3835,
-    "xg_away": 1.5801
-   }
-  },
-  {
-   "league": "La Liga",
-   "league_in_rule": true,
-   "date": "2026-12-05",
-   "time": "21:00",
-   "kickoff": "2026-12-05T21:00:00+01:00",
-   "home": "Barcelona",
-   "away": "Celta",
-   "fixture_source": "football-data",
-   "outcomes": {
-    "h": {
-     "label": "hjemmeseier",
-     "p": 0.8429,
-     "p_rule": 0.8407,
-     "nt_min_odds": 1.21,
-     "avg_odds": 1.15,
-     "sharp_odds": 1.18
-    },
-    "d": {
-     "label": "uavgjort",
-     "p": 0.1006,
-     "p_rule": 0.0992,
-     "nt_min_odds": 10.28,
-     "avg_odds": 8.47,
-     "sharp_odds": 10.0
-    },
-    "a": {
-     "label": "borteseier",
-     "p": 0.0565,
-     "p_rule": 0.0601,
-     "nt_min_odds": 16.97,
-     "avg_odds": 13.31,
-     "sharp_odds": 16.5
-    }
-   },
-   "over25": {
-    "p_model": 0.7918,
-    "p_market": 0.776,
-    "avg_over": 1.22,
-    "avg_under": 3.98
-   },
-   "btts": {
-    "p_model": 0.5411
-   },
-   "own_model": {
-    "p_h": 0.7678,
-    "p_d": 0.1448,
-    "p_a": 0.0873,
-    "xg_home": 2.7538,
-    "xg_away": 0.8547
-   }
-  },
-  {
    "league": "Serie A",
    "league_in_rule": true,
    "date": "2026-12-06",
@@ -2386,7 +46,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.418,
+     "p": 0.4173,
      "p_rule": 0.4225,
      "nt_min_odds": 2.41,
      "avg_odds": 2.23,
@@ -2394,7 +54,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.3129,
+     "p": 0.3139,
      "p_rule": 0.3116,
      "nt_min_odds": 3.27,
      "avg_odds": 3.11,
@@ -2402,7 +62,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.269,
+     "p": 0.2687,
      "p_rule": 0.2659,
      "nt_min_odds": 3.84,
      "avg_odds": 3.41,
@@ -2410,13 +70,13 @@
     }
    },
    "over25": {
-    "p_model": 0.4145,
+    "p_model": 0.4142,
     "p_market": 0.4132,
     "avg_over": 2.22,
     "avg_under": 1.62
    },
    "btts": {
-    "p_model": 0.5139
+    "p_model": 0.514
    },
    "own_model": {
     "p_h": 0.4115,
@@ -2446,7 +106,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2353,
+     "p": 0.2345,
      "p_rule": 0.2354,
      "nt_min_odds": 4.33,
      "avg_odds": 3.97,
@@ -2454,7 +114,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.1898,
+     "p": 0.1906,
      "p_rule": 0.206,
      "nt_min_odds": 4.95,
      "avg_odds": 4.55,
@@ -2462,20 +122,20 @@
     }
    },
    "over25": {
-    "p_model": 0.5882,
+    "p_model": 0.5883,
     "p_market": 0.5771,
     "avg_over": 1.62,
     "avg_under": 2.21
    },
    "btts": {
-    "p_model": 0.5566
+    "p_model": 0.5567
    },
    "own_model": {
-    "p_h": 0.5156,
-    "p_d": 0.2428,
-    "p_a": 0.2416,
-    "xg_home": 1.7265,
-    "xg_away": 1.1097
+    "p_h": 0.5152,
+    "p_d": 0.2429,
+    "p_a": 0.2419,
+    "xg_home": 1.7259,
+    "xg_away": 1.1105
    }
   },
   {
@@ -2490,7 +150,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.383,
+     "p": 0.3837,
      "p_rule": 0.3837,
      "nt_min_odds": 2.66,
      "avg_odds": 2.36,
@@ -2498,7 +158,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.266,
+     "p": 0.2655,
      "p_rule": 0.2686,
      "nt_min_odds": 3.8,
      "avg_odds": 3.48,
@@ -2506,7 +166,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.351,
+     "p": 0.3508,
      "p_rule": 0.3478,
      "nt_min_odds": 2.93,
      "avg_odds": 2.65,
@@ -2514,20 +174,20 @@
     }
    },
    "over25": {
-    "p_model": 0.5832,
+    "p_model": 0.5833,
     "p_market": 0.5573,
     "avg_over": 1.63,
     "avg_under": 2.15
    },
    "btts": {
-    "p_model": 0.5506
+    "p_model": 0.5507
    },
    "own_model": {
-    "p_h": 0.4523,
-    "p_d": 0.2644,
-    "p_a": 0.2833,
-    "xg_home": 1.5655,
-    "xg_away": 1.1933
+    "p_h": 0.4521,
+    "p_d": 0.2645,
+    "p_a": 0.2834,
+    "xg_home": 1.5648,
+    "xg_away": 1.1931
    }
   },
   {
@@ -2542,7 +202,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.4488,
+     "p": 0.45,
      "p_rule": 0.4449,
      "nt_min_odds": 2.29,
      "avg_odds": 2.09,
@@ -2550,7 +210,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2668,
+     "p": 0.2659,
      "p_rule": 0.2519,
      "nt_min_odds": 4.05,
      "avg_odds": 3.59,
@@ -2558,7 +218,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2844,
+     "p": 0.2842,
      "p_rule": 0.3031,
      "nt_min_odds": 3.37,
      "avg_odds": 3.02,
@@ -2566,20 +226,20 @@
     }
    },
    "over25": {
-    "p_model": 0.6224,
+    "p_model": 0.6227,
     "p_market": 0.6244,
     "avg_over": 1.53,
     "avg_under": 2.35
    },
    "btts": {
-    "p_model": 0.5806
+    "p_model": 0.5804
    },
    "own_model": {
-    "p_h": 0.4748,
-    "p_d": 0.2417,
-    "p_a": 0.2835,
-    "xg_home": 1.8138,
-    "xg_away": 1.3639
+    "p_h": 0.4743,
+    "p_d": 0.2419,
+    "p_a": 0.2838,
+    "xg_home": 1.8112,
+    "xg_away": 1.3634
    }
   },
   {
@@ -2594,7 +254,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.5645,
+     "p": 0.5662,
      "p_rule": 0.5414,
      "nt_min_odds": 1.88,
      "avg_odds": 1.72,
@@ -2602,7 +262,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2282,
+     "p": 0.2266,
      "p_rule": 0.2266,
      "nt_min_odds": 4.5,
      "avg_odds": 3.98,
@@ -2610,7 +270,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2074,
+     "p": 0.2072,
      "p_rule": 0.232,
      "nt_min_odds": 4.4,
      "avg_odds": 3.87,
@@ -2618,20 +278,20 @@
     }
    },
    "over25": {
-    "p_model": 0.6681,
+    "p_model": 0.6686,
     "p_market": 0.6506,
     "avg_over": 1.4,
     "avg_under": 2.73
    },
    "btts": {
-    "p_model": 0.6305
+    "p_model": 0.6304
    },
    "own_model": {
-    "p_h": 0.5792,
-    "p_d": 0.1992,
+    "p_h": 0.5791,
+    "p_d": 0.1993,
     "p_a": 0.2216,
-    "xg_home": 2.4161,
-    "xg_away": 1.474
+    "xg_home": 2.4153,
+    "xg_away": 1.4737
    }
   },
   {
@@ -2646,7 +306,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.4784,
+     "p": 0.4781,
      "p_rule": 0.4815,
      "nt_min_odds": 2.12,
      "avg_odds": 2.01,
@@ -2654,7 +314,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2809,
+     "p": 0.2808,
      "p_rule": 0.2729,
      "nt_min_odds": 3.74,
      "avg_odds": 3.41,
@@ -2662,7 +322,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2407,
+     "p": 0.2412,
      "p_rule": 0.2456,
      "nt_min_odds": 4.15,
      "avg_odds": 3.63,
@@ -2670,7 +330,7 @@
     }
    },
    "over25": {
-    "p_model": 0.4455,
+    "p_model": 0.4453,
     "p_market": 0.4472,
     "avg_over": 2.06,
     "avg_under": 1.71
@@ -2681,9 +341,9 @@
    "own_model": {
     "p_h": 0.4181,
     "p_d": 0.2709,
-    "p_a": 0.311,
-    "xg_home": 1.4214,
-    "xg_away": 1.192
+    "p_a": 0.3111,
+    "xg_home": 1.4215,
+    "xg_away": 1.1922
    }
   },
   {
@@ -2698,7 +358,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.4014,
+     "p": 0.4012,
      "p_rule": 0.4127,
      "nt_min_odds": 2.47,
      "avg_odds": 2.31,
@@ -2714,7 +374,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.3118,
+     "p": 0.312,
      "p_rule": 0.3002,
      "nt_min_odds": 3.4,
      "avg_odds": 3.02,
@@ -2722,20 +382,20 @@
     }
    },
    "over25": {
-    "p_model": 0.5104,
+    "p_model": 0.5102,
     "p_market": 0.4861,
     "avg_over": 1.89,
     "avg_under": 1.85
    },
    "btts": {
-    "p_model": 0.5003
+    "p_model": 0.5004
    },
    "own_model": {
     "p_h": 0.3964,
     "p_d": 0.3073,
     "p_a": 0.2963,
-    "xg_home": 1.233,
-    "xg_away": 1.0313
+    "xg_home": 1.2331,
+    "xg_away": 1.0314
    }
   },
   {
@@ -2750,7 +410,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.5435,
+     "p": 0.5436,
      "p_rule": 0.5408,
      "nt_min_odds": 1.89,
      "avg_odds": 1.76,
@@ -2758,7 +418,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2552,
+     "p": 0.2547,
      "p_rule": 0.2519,
      "nt_min_odds": 4.05,
      "avg_odds": 3.74,
@@ -2766,7 +426,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2013,
+     "p": 0.2017,
      "p_rule": 0.2073,
      "nt_min_odds": 4.92,
      "avg_odds": 4.35,
@@ -2783,11 +443,11 @@
     "p_model": 0.5229
    },
    "own_model": {
-    "p_h": 0.5099,
+    "p_h": 0.5098,
     "p_d": 0.2709,
     "p_a": 0.2193,
-    "xg_home": 1.5989,
-    "xg_away": 0.9713
+    "xg_home": 1.5988,
+    "xg_away": 0.9715
    }
   },
   {
@@ -2802,7 +462,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.2579,
+     "p": 0.258,
      "p_rule": 0.2539,
      "nt_min_odds": 4.02,
      "avg_odds": 3.67,
@@ -2810,7 +470,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2598,
+     "p": 0.2596,
      "p_rule": 0.2606,
      "nt_min_odds": 3.91,
      "avg_odds": 3.55,
@@ -2818,7 +478,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.4823,
+     "p": 0.4824,
      "p_rule": 0.4855,
      "nt_min_odds": 2.1,
      "avg_odds": 1.94,
@@ -2832,14 +492,14 @@
     "avg_under": 1.93
    },
    "btts": {
-    "p_model": 0.5312
+    "p_model": 0.5313
    },
    "own_model": {
-    "p_h": 0.2599,
+    "p_h": 0.26,
     "p_d": 0.2626,
-    "p_a": 0.4775,
-    "xg_home": 1.067,
-    "xg_away": 1.536
+    "p_a": 0.4774,
+    "xg_home": 1.0671,
+    "xg_away": 1.5357
    }
   },
   {
@@ -2854,7 +514,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.4616,
+     "p": 0.4614,
      "p_rule": 0.4851,
      "nt_min_odds": 2.1,
      "avg_odds": 1.97,
@@ -2862,7 +522,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2576,
+     "p": 0.2569,
      "p_rule": 0.2474,
      "nt_min_odds": 4.12,
      "avg_odds": 3.83,
@@ -2870,7 +530,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2808,
+     "p": 0.2817,
      "p_rule": 0.2675,
      "nt_min_odds": 3.81,
      "avg_odds": 3.37,
@@ -2878,7 +538,7 @@
     }
    },
    "over25": {
-    "p_model": 0.6687,
+    "p_model": 0.6689,
     "p_market": 0.645,
     "avg_over": 1.46,
     "avg_under": 2.61
@@ -2887,11 +547,11 @@
     "p_model": 0.556
    },
    "own_model": {
-    "p_h": 0.4607,
+    "p_h": 0.4606,
     "p_d": 0.2416,
-    "p_a": 0.2977,
-    "xg_home": 1.6275,
-    "xg_away": 1.2613
+    "p_a": 0.2978,
+    "xg_home": 1.6273,
+    "xg_away": 1.2612
    }
   },
   {
@@ -2914,7 +574,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2658,
+     "p": 0.2655,
      "p_rule": 0.2699,
      "nt_min_odds": 3.78,
      "avg_odds": 3.48,
@@ -2922,7 +582,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2084,
+     "p": 0.2085,
      "p_rule": 0.2159,
      "nt_min_odds": 4.72,
      "avg_odds": 4.16,
@@ -2930,20 +590,20 @@
     }
    },
    "over25": {
-    "p_model": 0.5069,
+    "p_model": 0.5068,
     "p_market": 0.4872,
     "avg_over": 1.86,
     "avg_under": 1.85
    },
    "btts": {
-    "p_model": 0.5073
+    "p_model": 0.5074
    },
    "own_model": {
     "p_h": 0.5008,
-    "p_d": 0.2804,
+    "p_d": 0.2803,
     "p_a": 0.2189,
-    "xg_home": 1.491,
-    "xg_away": 0.9016
+    "xg_home": 1.4913,
+    "xg_away": 0.9018
    }
   },
   {
@@ -2958,7 +618,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.555,
+     "p": 0.5549,
      "p_rule": 0.5447,
      "nt_min_odds": 1.87,
      "avg_odds": 1.71,
@@ -2966,7 +626,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2531,
+     "p": 0.2526,
      "p_rule": 0.2556,
      "nt_min_odds": 3.99,
      "avg_odds": 3.63,
@@ -2974,7 +634,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.1919,
+     "p": 0.1924,
      "p_rule": 0.1997,
      "nt_min_odds": 5.11,
      "avg_odds": 4.34,
@@ -2991,11 +651,11 @@
     "p_model": 0.5612
    },
    "own_model": {
-    "p_h": 0.473,
-    "p_d": 0.2599,
-    "p_a": 0.267,
-    "xg_home": 1.6539,
-    "xg_away": 1.1924
+    "p_h": 0.4735,
+    "p_d": 0.2598,
+    "p_a": 0.2667,
+    "xg_home": 1.6551,
+    "xg_away": 1.1918
    }
   },
   {
@@ -3018,7 +678,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2203,
+     "p": 0.2195,
      "p_rule": 0.2201,
      "nt_min_odds": 4.64,
      "avg_odds": 4.19,
@@ -3026,7 +686,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.5743,
+     "p": 0.5751,
      "p_rule": 0.5966,
      "nt_min_odds": 1.71,
      "avg_odds": 1.61,
@@ -3040,14 +700,14 @@
     "avg_under": 2.37
    },
    "btts": {
-    "p_model": 0.4702
+    "p_model": 0.4703
    },
    "own_model": {
-    "p_h": 0.1536,
-    "p_d": 0.2477,
-    "p_a": 0.5987,
-    "xg_home": 0.7498,
-    "xg_away": 1.717
+    "p_h": 0.1537,
+    "p_d": 0.2478,
+    "p_a": 0.5985,
+    "xg_home": 0.7505,
+    "xg_away": 1.7171
    }
   },
   {
@@ -3062,7 +722,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.1677,
+     "p": 0.1671,
      "p_rule": 0.1739,
      "nt_min_odds": 5.87,
      "avg_odds": 5.03,
@@ -3070,7 +730,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.1869,
+     "p": 0.1861,
      "p_rule": 0.2065,
      "nt_min_odds": 4.94,
      "avg_odds": 4.51,
@@ -3078,7 +738,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.6454,
+     "p": 0.6468,
      "p_rule": 0.6196,
      "nt_min_odds": 1.65,
      "avg_odds": 1.54,
@@ -3086,7 +746,7 @@
     }
    },
    "over25": {
-    "p_model": 0.6683,
+    "p_model": 0.6686,
     "p_market": 0.6481,
     "avg_over": 1.46,
     "avg_under": 2.6
@@ -3095,11 +755,11 @@
     "p_model": 0.5442
    },
    "own_model": {
-    "p_h": 0.2311,
+    "p_h": 0.2312,
     "p_d": 0.2454,
     "p_a": 0.5235,
-    "xg_home": 1.0827,
-    "xg_away": 1.7411
+    "xg_home": 1.0829,
+    "xg_away": 1.7414
    }
   },
   {
@@ -3114,7 +774,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.4753,
+     "p": 0.4754,
      "p_rule": 0.4733,
      "nt_min_odds": 2.15,
      "avg_odds": 2.0,
@@ -3122,7 +782,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2635,
+     "p": 0.263,
      "p_rule": 0.2616,
      "nt_min_odds": 3.9,
      "avg_odds": 3.61,
@@ -3130,7 +790,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2611,
+     "p": 0.2616,
      "p_rule": 0.2651,
      "nt_min_odds": 3.85,
      "avg_odds": 3.41,
@@ -3138,20 +798,20 @@
     }
    },
    "over25": {
-    "p_model": 0.573,
+    "p_model": 0.5732,
     "p_market": 0.5821,
     "avg_over": 1.63,
     "avg_under": 2.2
    },
    "btts": {
-    "p_model": 0.6103
+    "p_model": 0.6102
    },
    "own_model": {
     "p_h": 0.4775,
     "p_d": 0.2296,
     "p_a": 0.2929,
-    "xg_home": 1.885,
-    "xg_away": 1.442
+    "xg_home": 1.8848,
+    "xg_away": 1.4419
    }
   },
   {
@@ -3166,7 +826,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.4565,
+     "p": 0.4571,
      "p_rule": 0.4277,
      "nt_min_odds": 2.39,
      "avg_odds": 2.19,
@@ -3174,7 +834,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2658,
+     "p": 0.2647,
      "p_rule": 0.2688,
      "nt_min_odds": 3.79,
      "avg_odds": 3.38,
@@ -3182,7 +842,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2777,
+     "p": 0.2782,
      "p_rule": 0.3035,
      "nt_min_odds": 3.36,
      "avg_odds": 2.94,
@@ -3190,7 +850,7 @@
     }
    },
    "over25": {
-    "p_model": 0.5496,
+    "p_model": 0.5498,
     "p_market": 0.5483,
     "avg_over": 1.69,
     "avg_under": 2.05
@@ -3199,11 +859,11 @@
     "p_model": 0.5874
    },
    "own_model": {
-    "p_h": 0.3592,
+    "p_h": 0.3589,
     "p_d": 0.258,
-    "p_a": 0.3827,
-    "xg_home": 1.4865,
-    "xg_away": 1.5402
+    "p_a": 0.3831,
+    "xg_home": 1.4857,
+    "xg_away": 1.5409
    }
   },
   {
@@ -3218,7 +878,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.2618,
+     "p": 0.262,
      "p_rule": 0.2667,
      "nt_min_odds": 3.82,
      "avg_odds": 3.5,
@@ -3226,7 +886,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2143,
+     "p": 0.2129,
      "p_rule": 0.2193,
      "nt_min_odds": 4.65,
      "avg_odds": 4.2,
@@ -3234,7 +894,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.5239,
+     "p": 0.5251,
      "p_rule": 0.514,
      "nt_min_odds": 1.98,
      "avg_odds": 1.84,
@@ -3242,7 +902,7 @@
     }
    },
    "over25": {
-    "p_model": 0.715,
+    "p_model": 0.7155,
     "p_market": 0.7021,
     "avg_over": 1.35,
     "avg_under": 3.09
@@ -3251,11 +911,11 @@
     "p_model": 0.6305
    },
    "own_model": {
-    "p_h": 0.3335,
-    "p_d": 0.2286,
-    "p_a": 0.4378,
-    "xg_home": 1.6646,
-    "xg_away": 1.9223
+    "p_h": 0.3336,
+    "p_d": 0.2287,
+    "p_a": 0.4377,
+    "xg_home": 1.665,
+    "xg_away": 1.9221
    }
   },
   {
@@ -3270,7 +930,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.2487,
+     "p": 0.2484,
      "p_rule": 0.2367,
      "nt_min_odds": 4.31,
      "avg_odds": 3.83,
@@ -3278,7 +938,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2657,
+     "p": 0.2659,
      "p_rule": 0.2761,
      "nt_min_odds": 3.69,
      "avg_odds": 3.46,
@@ -3286,7 +946,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.4856,
+     "p": 0.4857,
      "p_rule": 0.4872,
      "nt_min_odds": 2.09,
      "avg_odds": 1.94,
@@ -3294,20 +954,20 @@
     }
    },
    "over25": {
-    "p_model": 0.5177,
+    "p_model": 0.5176,
     "p_market": 0.4962,
     "avg_over": 1.84,
     "avg_under": 1.89
    },
    "btts": {
-    "p_model": 0.5044
+    "p_model": 0.5045
    },
    "own_model": {
-    "p_h": 0.2161,
+    "p_h": 0.2162,
     "p_d": 0.2875,
-    "p_a": 0.4963,
-    "xg_home": 0.8793,
-    "xg_away": 1.4592
+    "p_a": 0.4962,
+    "xg_home": 0.8797,
+    "xg_away": 1.4593
    }
   },
   {
@@ -3322,7 +982,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.6777,
+     "p": 0.6769,
      "p_rule": 0.6682,
      "nt_min_odds": 1.53,
      "avg_odds": 1.42,
@@ -3330,7 +990,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2058,
+     "p": 0.2057,
      "p_rule": 0.2074,
      "nt_min_odds": 4.92,
      "avg_odds": 4.49,
@@ -3338,7 +998,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.1165,
+     "p": 0.1174,
      "p_rule": 0.1244,
      "nt_min_odds": 8.2,
      "avg_odds": 7.11,
@@ -3355,11 +1015,11 @@
     "p_model": 0.5105
    },
    "own_model": {
-    "p_h": 0.6052,
+    "p_h": 0.605,
     "p_d": 0.2228,
-    "p_a": 0.1721,
-    "xg_home": 1.8298,
-    "xg_away": 0.8547
+    "p_a": 0.1722,
+    "xg_home": 1.8295,
+    "xg_away": 0.855
    }
   },
   {
@@ -3374,7 +1034,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.385,
+     "p": 0.3843,
      "p_rule": 0.3766,
      "nt_min_odds": 2.71,
      "avg_odds": 2.44,
@@ -3382,7 +1042,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.3243,
+     "p": 0.3255,
      "p_rule": 0.3289,
      "nt_min_odds": 3.1,
      "avg_odds": 2.9,
@@ -3390,7 +1050,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2907,
+     "p": 0.2902,
      "p_rule": 0.2945,
      "nt_min_odds": 3.46,
      "avg_odds": 3.16,
@@ -3398,20 +1058,20 @@
     }
    },
    "over25": {
-    "p_model": 0.35,
+    "p_model": 0.3494,
     "p_market": 0.3379,
     "avg_over": 2.65,
     "avg_under": 1.44
    },
    "btts": {
-    "p_model": 0.4443
+    "p_model": 0.4445
    },
    "own_model": {
-    "p_h": 0.3603,
-    "p_d": 0.3405,
-    "p_a": 0.2992,
-    "xg_home": 0.9475,
-    "xg_away": 0.8361
+    "p_h": 0.3606,
+    "p_d": 0.3404,
+    "p_a": 0.299,
+    "xg_home": 0.9482,
+    "xg_away": 0.8358
    }
   },
   {
@@ -3426,7 +1086,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.449,
+     "p": 0.4489,
      "p_rule": 0.4501,
      "nt_min_odds": 2.27,
      "avg_odds": 2.06,
@@ -3434,7 +1094,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2899,
+     "p": 0.29,
      "p_rule": 0.2848,
      "nt_min_odds": 3.58,
      "avg_odds": 3.23,
@@ -3442,7 +1102,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2612,
+     "p": 0.2611,
      "p_rule": 0.2651,
      "nt_min_odds": 3.85,
      "avg_odds": 3.38,
@@ -3450,7 +1110,7 @@
     }
    },
    "over25": {
-    "p_model": 0.4704,
+    "p_model": 0.4702,
     "p_market": 0.466,
     "avg_over": 1.98,
     "avg_under": 1.74
@@ -3462,8 +1122,8 @@
     "p_h": 0.4508,
     "p_d": 0.2894,
     "p_a": 0.2598,
-    "xg_home": 1.3919,
-    "xg_away": 0.9963
+    "xg_home": 1.3922,
+    "xg_away": 0.9964
    }
   },
   {
@@ -3478,7 +1138,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.4743,
+     "p": 0.4749,
      "p_rule": 0.4812,
      "nt_min_odds": 2.12,
      "avg_odds": 1.96,
@@ -3486,7 +1146,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2545,
+     "p": 0.2537,
      "p_rule": 0.2509,
      "nt_min_odds": 4.06,
      "avg_odds": 3.78,
@@ -3494,7 +1154,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2711,
+     "p": 0.2713,
      "p_rule": 0.2679,
      "nt_min_odds": 3.81,
      "avg_odds": 3.39,
@@ -3502,7 +1162,7 @@
     }
    },
    "over25": {
-    "p_model": 0.6388,
+    "p_model": 0.6391,
     "p_market": 0.6256,
     "avg_over": 1.49,
     "avg_under": 2.51
@@ -3513,9 +1173,9 @@
    "own_model": {
     "p_h": 0.5603,
     "p_d": 0.2134,
-    "p_a": 0.2264,
-    "xg_home": 2.1162,
-    "xg_away": 1.2922
+    "p_a": 0.2263,
+    "xg_home": 2.1161,
+    "xg_away": 1.2921
    }
   },
   {
@@ -3530,7 +1190,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.8075,
+     "p": 0.8068,
      "p_rule": 0.7925,
      "nt_min_odds": 1.29,
      "avg_odds": 1.21,
@@ -3538,7 +1198,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.1313,
+     "p": 0.1309,
      "p_rule": 0.1415,
      "nt_min_odds": 7.21,
      "avg_odds": 6.55,
@@ -3546,7 +1206,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.0612,
+     "p": 0.0622,
      "p_rule": 0.066,
      "nt_min_odds": 15.45,
      "avg_odds": 12.38,
@@ -3554,20 +1214,20 @@
     }
    },
    "over25": {
-    "p_model": 0.6411,
+    "p_model": 0.6412,
     "p_market": 0.6169,
     "avg_over": 1.52,
     "avg_under": 2.42
    },
    "btts": {
-    "p_model": 0.4817
+    "p_model": 0.4816
    },
    "own_model": {
     "p_h": 0.639,
     "p_d": 0.2171,
     "p_a": 0.1439,
-    "xg_home": 1.846,
-    "xg_away": 0.7359
+    "xg_home": 1.8459,
+    "xg_away": 0.736
    }
   },
   {
@@ -3590,7 +1250,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2155,
+     "p": 0.2143,
      "p_rule": 0.2096,
      "nt_min_odds": 4.87,
      "avg_odds": 4.31,
@@ -3598,7 +1258,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.1813,
+     "p": 0.1824,
      "p_rule": 0.1859,
      "nt_min_odds": 5.49,
      "avg_odds": 4.77,
@@ -3606,7 +1266,7 @@
     }
    },
    "over25": {
-    "p_model": 0.6476,
+    "p_model": 0.6479,
     "p_market": 0.6274,
     "avg_over": 1.5,
     "avg_under": 2.48
@@ -3615,11 +1275,11 @@
     "p_model": 0.5447
    },
    "own_model": {
-    "p_h": 0.5637,
+    "p_h": 0.5636,
     "p_d": 0.2307,
     "p_a": 0.2057,
-    "xg_home": 1.8976,
-    "xg_away": 1.066
+    "xg_home": 1.8977,
+    "xg_away": 1.0662
    }
   },
   {
@@ -3634,7 +1294,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.4451,
+     "p": 0.4449,
      "p_rule": 0.4342,
      "nt_min_odds": 2.35,
      "avg_odds": 2.17,
@@ -3642,7 +1302,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2806,
+     "p": 0.2801,
      "p_rule": 0.2789,
      "nt_min_odds": 3.66,
      "avg_odds": 3.44,
@@ -3650,7 +1310,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.2742,
+     "p": 0.2751,
      "p_rule": 0.2869,
      "nt_min_odds": 3.55,
      "avg_odds": 3.16,
@@ -3664,14 +1324,14 @@
     "avg_under": 2.03
    },
    "btts": {
-    "p_model": 0.5278
+    "p_model": 0.5279
    },
    "own_model": {
     "p_h": 0.3454,
     "p_d": 0.2589,
-    "p_a": 0.3957,
-    "xg_home": 1.265,
-    "xg_away": 1.3731
+    "p_a": 0.3956,
+    "xg_home": 1.2649,
+    "xg_away": 1.3728
    }
   },
   {
@@ -3686,7 +1346,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.6014,
+     "p": 0.6011,
      "p_rule": 0.5685,
      "nt_min_odds": 1.79,
      "avg_odds": 1.65,
@@ -3694,7 +1354,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.23,
+     "p": 0.2291,
      "p_rule": 0.2459,
      "nt_min_odds": 4.15,
      "avg_odds": 3.96,
@@ -3702,7 +1362,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.1686,
+     "p": 0.1698,
      "p_rule": 0.1856,
      "nt_min_odds": 5.5,
      "avg_odds": 4.85,
@@ -3710,7 +1370,7 @@
     }
    },
    "over25": {
-    "p_model": 0.5763,
+    "p_model": 0.5762,
     "p_market": 0.5445,
     "avg_over": 1.68,
     "avg_under": 2.1
@@ -3722,7 +1382,7 @@
     "p_h": 0.4511,
     "p_d": 0.2631,
     "p_a": 0.2858,
-    "xg_home": 1.4215,
+    "xg_home": 1.4214,
     "xg_away": 1.0731
    }
   },
@@ -3738,7 +1398,7 @@
    "outcomes": {
     "h": {
      "label": "hjemmeseier",
-     "p": 0.6826,
+     "p": 0.6825,
      "p_rule": 0.6745,
      "nt_min_odds": 1.51,
      "avg_odds": 1.42,
@@ -3746,7 +1406,7 @@
     },
     "d": {
      "label": "uavgjort",
-     "p": 0.2064,
+     "p": 0.206,
      "p_rule": 0.2037,
      "nt_min_odds": 5.01,
      "avg_odds": 4.51,
@@ -3754,7 +1414,7 @@
     },
     "a": {
      "label": "borteseier",
-     "p": 0.111,
+     "p": 0.1115,
      "p_rule": 0.1217,
      "nt_min_odds": 8.38,
      "avg_odds": 6.98,
@@ -3762,20 +1422,20 @@
     }
    },
    "over25": {
-    "p_model": 0.5345,
+    "p_model": 0.5346,
     "p_market": 0.5441,
     "avg_over": 1.75,
     "avg_under": 2.01
    },
    "btts": {
-    "p_model": 0.5395
+    "p_model": 0.5394
    },
    "own_model": {
-    "p_h": 0.6176,
+    "p_h": 0.6175,
     "p_d": 0.217,
-    "p_a": 0.1654,
-    "xg_home": 2.0088,
-    "xg_away": 0.9418
+    "p_a": 0.1655,
+    "xg_home": 2.0086,
+    "xg_away": 0.9421
    }
   }
  ],
