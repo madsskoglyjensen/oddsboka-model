@@ -1,3 +1,5 @@
+> **Avsluttet 10. desember 2026.** Oddsboka testet på papir om en datadrevet metode kan slå Norsk Tippings fotballodds. Svaret etter seks uker og 369 kamper var nei: NT tar 6–12 % margin, og bare 3 av 1 101 målte priser var minst 2 % bedre enn Pinnacle. Kjøringene er satt på pause, og koden står som den var.
+
 # Oddsboka-modellen
 
 Statistisk modell bak [Oddsboka](https://claude.ai/artifact/B5QpUXS568brJm3bcUh715): paper trading på fotball (topp 5-ligaene + Championship, League One, 2. Bundesliga og Serie B), fiktiv bankroll på $100. Ingen ekte penger.

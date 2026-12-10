@@ -5,8 +5,9 @@ name: oddsboka-model
 # første kjøringen som faktisk starter gjør jobben. Morgenkjøringen kl. 08:00 bygger modellfila selv
 # (scripts/build_daily.sh), så denne jobben er reserve for dagsfila og hovedvei for ukentlig læring.
 on:
-  schedule:
-    - cron: "*/20 0-10 * * *"  # ca. 01:00–11:40 norsk tid, hvert 20. minutt
+  # Prosjektet ble avsluttet 10. des 2026: den faste timeplanen er slått av. Kan fortsatt startes for hånd.
+  # schedule:
+  #   - cron: "*/20 0-10 * * *"
   workflow_dispatch:
     inputs:
       learn:
