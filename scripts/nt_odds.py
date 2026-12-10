@@ -83,7 +83,7 @@ async def main() -> int:
         for c in sport.get("bonavigationnodes") or []:
             cn = c.get("name")
             want = LEAGUES.get(cn)
-            cups = cn == "Internasjonale klubbkamper"
+            cups = cn in ("Internasjonale klubbkamper", "Europa")  # NT flytter europacupene mellom disse
             nat = a.landslag and cn == "Internasjonal"
             if not (want or cups or nat):
                 continue
